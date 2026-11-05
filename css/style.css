@@ -1309,6 +1309,13 @@ p {
   color: #55505d;
 }
 
+.contact-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.3rem;
+}
+
 .contact-email {
   display: inline-flex;
   min-height: 45px;

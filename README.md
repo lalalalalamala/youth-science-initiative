@@ -14,9 +14,12 @@ Then visit `http://localhost:8000`.
 
 ## Site files
 
-- `index.html` contains the page content and semantic structure.
+- `index.html` contains the main page content and semantic structure.
+- `registration.html` contains the styled Oobleck Odyssey registration page. It uses the Google Form `formResponse` endpoint with the live question entry IDs, while keeping the original Google Form available as a fallback link.
 - `css/style.css` contains the design system, responsive layouts, and motion styles.
+- `css/registration.css` contains the registration page layout and form styling.
 - `js/main.js` handles the mobile navigation, current year, staggered scroll reveals, and interactive science backgrounds.
+- `js/registration.js` handles client-side validation and the inline submission status for the registration form.
 - `Untitled453_20260915174618.webp` is the supplied YSI logo, used in the header, footer, and favicon.
 - The two new supplied JPG images show children experimenting and scientists in a laboratory in the hero. The three community images remain in the impact gallery. These images illustrate the mission rather than document YSI events.
 
@@ -25,3 +28,20 @@ The page works without JavaScript; the navigation remains visible and content is
 ## Updating content
 
 Keep program ages and contact information in `index.html` aligned with current YSI details. Program cards use email links so visitors can ask about current opportunities without relying on event dates that may become stale.
+
+## Registration form mapping
+
+The custom registration page posts directly to the Google Form response endpoint. If the Google Form questions are edited or reordered, refresh the public form and update the matching `entry.*` names in `registration.html`.
+
+- Child name: `entry.641594658`
+- Parent / guardian email: `entry.353281445`
+- Relation: `entry.1077755664`
+- Phone: `entry.1220119108`
+- Child age: `entry.538004215`
+- Contact preference: `entry.1542110001`
+- Media consent: `entry.2116466058`
+- Special care: `entry.2125298541`
+- Reason for attending: `entry.812491850`
+- Waitlist: `entry.785388853`
+- How they heard about YSI: `entry.317042710`
+- Upcoming-event emails: `entry.333224440`
