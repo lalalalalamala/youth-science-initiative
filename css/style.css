@@ -2121,3 +2121,157 @@ p {
     transform: none;
   }
 }
+
+/* Sponsors */
+
+.sponsors-section {
+  padding-block: clamp(6rem, 10vw, 10rem);
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+}
+
+.sponsors-header {
+  margin-bottom: clamp(3.5rem, 6vw, 6rem);
+}
+
+.sponsors-header .section-index {
+  margin: 0;
+}
+
+.sponsors-header .section-heading {
+  margin-top: 1.8rem;
+  margin-bottom: 0;
+  font-size: clamp(3.5rem, 6.5vw, 6.1rem);
+}
+
+.sponsors-header .section-heading em {
+  color: #738d08;
+}
+
+/* Sponsorship tiers */
+
+.sponsor-tier {
+  width: 100%;
+  text-align: center;
+  --logo-width: 250px;
+  --logo-height: 130px;
+}
+
+.sponsor-tier-heading {
+  margin: 0 0 2.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+}
+
+.sponsor-tier + .sponsor-tier {
+  margin-top: clamp(4rem, 7vw, 7rem);
+  padding-top: clamp(4rem, 7vw, 7rem);
+  border-top: 1px solid var(--line);
+}
+
+/* Sponsor layout */
+
+.sponsor-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.supporter-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 100%;
+}
+
+.supporter-logo {
+  display: flex;
+  width: min(var(--logo-width), 75vw);
+  height: var(--logo-height);
+  align-items: center;
+  justify-content: center;
+  transition: transform 200ms var(--ease-out);
+}
+
+.supporter-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.supporter-logo:hover {
+  transform: translateY(-5px);
+}
+
+.supporter-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+/* Sponsorship tier sizes */
+
+.tier-gold {
+  --logo-width: 400px;
+  --logo-height: 220px;
+}
+
+.tier-silver {
+  --logo-width: 350px;
+  --logo-height: 190px;
+}
+
+.tier-bronze {
+  --logo-width: 300px;
+  --logo-height: 160px;
+}
+
+.tier-supporter {
+  --logo-width: 250px;
+  --logo-height: 130px;
+}
+
+/* Mobile */
+
+@media (max-width: 560px) {
+  .sponsors-section {
+    padding-block: clamp(5.5rem, 10vw, 9rem);
+  }
+
+  .sponsors-header {
+    margin-bottom: 3rem;
+  }
+
+  .sponsors-header .section-heading {
+    font-size: clamp(3rem, 12vw, 4.2rem);
+  }
+
+  .sponsor-tier-heading {
+    margin-bottom: 2rem;
+  }
+
+  .supporter-card {
+    gap: 1.25rem;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .supporter-logo {
+    transition: none;
+  }
+
+  .supporter-logo:hover {
+    transform: none;
+  }
+}
